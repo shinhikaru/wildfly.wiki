@@ -23,9 +23,13 @@ org.jboss.weld.exceptions.DeploymentException: WELD-001408: Unsatisfied dependen
 CDI1.0を使ってビルドした場合、特にご注意ください。
 
 参照資料：
+
 https://docs.oracle.com/javaee/7/tutorial/cdi-adv001.htm
+
 https://www.ibm.com/support/knowledgecenter/ja/SSEQTP_8.5.5/com.ibm.websphere.wlp.doc/ae/cwlp_cdi_behavior.html
+
 http://www.cdi-spec.org/news/2014/04/14/CDI-1_2-released/
+
 http://docs.jboss.org/cdi/spec/1.2/cdi-spec-diff.html
 
 3.jboss-deployment-structure.xml　の問題
